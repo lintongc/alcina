@@ -1,7 +1,7 @@
 # SP2
 SP2 status check
 
-## 
+## Housekeeping
 Settings: sample flow rate (120 vccm), chamber pressure (outdoor pressure as a unit of mb), chamber temperature (sample temperature as unit of °C), and laser power (full power as 5V).
 ![sp2 20261126](plots/sp2config/sp2_config_20261126.png)
 ![sp2 20261127](plots/sp2config/sp2_config_20261127.png)
