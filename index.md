@@ -2,7 +2,7 @@
 
 <div style="display: flex; align-items: center; gap: 20px;">
   <p style="font-size: 20px; font-family: Arial, sans-serif;font-weight: bold; font-style: italic;">
-  Antarctic Low Cloud Interaction with Natural Aerosol  (ALCINA) </p>
+  Antarctic Low Cloud Interaction with Natural Aerosol</p>
   <img src="plots/alcina_logo.png" alt="alcina logo" width="150">
 </div>
 
