@@ -4,9 +4,9 @@ SP2 rBC number concentration and size distribution.
 
 <div style="max-width: 900px;">
   <div style="display: flex; align-items: center; gap: 10px;">
-    <button id="prev">◀</button>
-    <input type="range" id="slider" min="0" value="0" style="flex: 1;">
-    <button id="next">▶</button>
+    <button id="prev">◁</button>
+    <input type="range" id="slider" min="0" value="0" style="flex: 1; accent-color: #7d63ed;">
+    <button id="next">▷</button>
     <strong id="label" style="min-width: 100px; text-align: right;"></strong>
   </div>
   <img id="plot" src="" alt="SP2 plot" style="width: 100%; margin-top: 10px;">

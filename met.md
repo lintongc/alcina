@@ -2,17 +2,39 @@
 
 ## 
 Flagged records marked with "#" were excluded. Possibly due to icing.
-![met 20261126](plots/metplots/met_temp_wind_261126.png)
-![met 20261127](plots/metplots/met_temp_wind_261127.png)
-![met 20261128](plots/metplots/met_temp_wind_261128.png)
-![met 20261129](plots/metplots/met_temp_wind_261129.png)
-![met 20261130](plots/metplots/met_temp_wind_261130.png)
-![met 20261201](plots/metplots/met_temp_wind_261201.png)
-![met 20261202](plots/metplots/met_temp_wind_261202.png)
-![met 20261203](plots/metplots/met_temp_wind_261203.png)
-![met 20261204](plots/metplots/met_temp_wind_261204.png)
-![met 20261205](plots/metplots/met_temp_wind_261205.png)
-![met 20261206](plots/metplots/met_temp_wind_261206.png)
+
+<div style="max-width: 900px;">
+  <div style="display: flex; align-items: center; gap: 10px;">
+    <button id="prev">◁</button>
+    <input type="range" id="slider" min="0" value="0" style="flex: 1; accent-color: #7d63ed;">
+    <button id="next">▷</button>
+    <strong id="label" style="min-width: 100px; text-align: right;"></strong>
+  </div>
+  <img id="plot" src="" alt="SP2 plot" style="width: 100%; margin-top: 10px;">
+</div>
+<script>
+const dates = [
+  "20261126", "20261127", "20261128", "20261129", "20261130",
+  "20261201", "20261202", "20261203", "20261204", "20261205"
+];
+const slider = document.getElementById("slider");
+const img = document.getElementById("plot");
+const label = document.getElementById("label");
+slider.max = dates.length - 1;
+slider.value = dates.length - 1;
+function show(i) {
+  i = Math.max(0, Math.min(dates.length - 1, i));
+  const d = dates[i];
+  slider.value = i;
+  img.src = "plots/metplots/met_temp_wind_" + d + ".png";
+  img.alt = "met " + d;
+  label.textContent = d.slice(0,4) + "-" + d.slice(4,6) + "-" + d.slice(6,8);
+}
+slider.addEventListener("input", () => show(+slider.value));
+document.getElementById("prev").onclick = () => show(+slider.value - 1);
+document.getElementById("next").onclick = () => show(+slider.value + 1);
+show(dates.length - 1);
+</script>
 
 <div style="display: flex; align-items: center; gap: 20px;">
   <img src="plots/NSF_Official_logo.png" alt="nsf logo" width="150">
