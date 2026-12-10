@@ -1,7 +1,7 @@
-# Ambient Weather condition 
+# Weather condition 
 
-## Plots from Vaisala WTX530
-Records marked with "#" were excluded. Possibly due to icing.
+## Vaisala WTX530
+Flagged records marked with "#" were excluded. Possibly due to icing.
 ![met 20261126](plots/metplots/met_temp_wind_261126.png)
 ![met 20261127](plots/metplots/met_temp_wind_261127.png)
 ![met 20261128](plots/metplots/met_temp_wind_261128.png)
