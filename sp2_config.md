@@ -16,5 +16,5 @@ Settings: sample flow rate (120 vccm), chamber pressure (outdoor pressure as a u
 
 <div style="display: flex; align-items: center; gap: 20px;">
   <img src="plots/NSF_Official_logo.png" alt="nsf logo" width="150">
-  <p>This research is supported by the National Science Foundation.</p>
+  <p>This research is supported by the National Science Foundation OPP Award 2130203.</p>
 </div>

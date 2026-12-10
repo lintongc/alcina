@@ -1,6 +1,6 @@
 # Weather condition 
 
-## Vaisala WTX530
+## 
 Flagged records marked with "#" were excluded. Possibly due to icing.
 ![met 20261126](plots/metplots/met_temp_wind_261126.png)
 ![met 20261127](plots/metplots/met_temp_wind_261127.png)
@@ -16,5 +16,5 @@ Flagged records marked with "#" were excluded. Possibly due to icing.
 
 <div style="display: flex; align-items: center; gap: 20px;">
   <img src="plots/NSF_Official_logo.png" alt="nsf logo" width="150">
-  <p>This research is supported by the National Science Foundation.</p>
+  <p>This research is supported by the National Science Foundation OPP Award 2130203.</p>
 </div>
