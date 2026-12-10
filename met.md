@@ -26,7 +26,7 @@ function show(i) {
   i = Math.max(0, Math.min(dates.length - 1, i));
   const d = dates[i];
   slider.value = i;
-  img.src = "plots/metplots/met_temp_wind_" + d + ".png";
+  img.src = "plots/metplots/met_temp_wind_" + d.slice(2,8) + ".png";
   img.alt = "met " + d;
   label.textContent = d.slice(0,4) + "-" + d.slice(4,6) + "-" + d.slice(6,8);
 }
