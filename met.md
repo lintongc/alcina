@@ -14,8 +14,8 @@ Flagged records marked with "#" were excluded. Possibly due to icing.
 </div>
 <script>
 const dates = [
-  "20261126", "20261127", "20261128", "20261129", "20261130",
-  "20261201", "20261202", "20261203", "20261204", "20261205"
+  "261126", "261127", "261128", "261129", "261130",
+  "261201", "261202", "261203", "261204", "261205"
 ];
 const slider = document.getElementById("slider");
 const img = document.getElementById("plot");
@@ -26,9 +26,9 @@ function show(i) {
   i = Math.max(0, Math.min(dates.length - 1, i));
   const d = dates[i];
   slider.value = i;
-  img.src = "plots/metplots/met_temp_wind_" + d.slice(2,8) + ".png";
-  img.alt = "met " + d;
-  label.textContent = d.slice(0,4) + "-" + d.slice(4,6) + "-" + d.slice(6,8);
+  img.src = "plots/metplots/met_temp_wind_" + d + ".png";
+  img.alt = "met 20" + d;
+  label.textContent = "20" + d.slice(0,2) + "-" + d.slice(2,4) + "-" + d.slice(4,6);
 }
 slider.addEventListener("input", () => show(+slider.value));
 document.getElementById("prev").onclick = () => show(+slider.value - 1);
