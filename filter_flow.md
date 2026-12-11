@@ -1,6 +1,6 @@
-# Weather condition 
+# Filter flow
 
-Flagged records marked with "#" were excluded. Possibly due to icing.
+Filter inlet and excess condition. 
 
 <div style="max-width: 900px;">
   <div style="display: flex; align-items: center; gap: 10px;">
