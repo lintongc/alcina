@@ -11,7 +11,7 @@ Settings: sample flow rate (120 vccm), chamber pressure (outdoor pressure as a u
     <button id="next">▷</button>
     <strong id="label" style="min-width: 100px; text-align: right;"></strong>
   </div>
-  <img id="plot" src="" alt="SP2 plot" style="width: 100%; margin-top: 10px;">
+  <img id="plot" src="" alt="SP2 config plot" style="width: 100%; margin-top: 10px;">
 </div>
 <script>
 const dates = [

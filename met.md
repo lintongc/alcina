@@ -1,6 +1,5 @@
 # Weather condition 
 
-## 
 Flagged records marked with "#" were excluded. Possibly due to icing.
 
 <div style="max-width: 900px;">
@@ -10,12 +9,13 @@ Flagged records marked with "#" were excluded. Possibly due to icing.
     <button id="next">▷</button>
     <strong id="label" style="min-width: 100px; text-align: right;"></strong>
   </div>
-  <img id="plot" src="" alt="SP2 plot" style="width: 100%; margin-top: 10px;">
+  <img id="plot" src="" alt="ambient plot" style="width: 100%; margin-top: 10px;">
 </div>
 <script>
 const dates = [
   "261126", "261127", "261128", "261129", "261130",
-  "261201", "261202", "261203", "261204", "261205"
+  "261201", "261202", "261203", "261204", "261205",
+  "261206",
 ];
 const slider = document.getElementById("slider");
 const img = document.getElementById("plot");
