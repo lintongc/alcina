@@ -1,6 +1,6 @@
 # Filter flow
 
-Filter inlet and excess condition. 
+Filter inlet and excess condition. Solid lines denote 1-minute average, grey lines denote raw readings. Flag for data is on.
 
 <div style="max-width: 900px;">
   <div style="display: flex; align-items: center; gap: 10px;">
